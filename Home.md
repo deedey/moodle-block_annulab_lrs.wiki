@@ -1,6 +1,6 @@
 Welcome to the moodle_annulabLRS wiki!
 
-Annulab LRS is currently adopts a dedicated LRS previously LMS Formagri.
+Annulab LRS is currently adopts a dedicated LRS previously to the LMS Formagri.
 You can create you account on http://lrs.annulab.com and configure your Moodle plugins like Tincanlaunch ana logstore_xapi with the parametrers delivered to you by annulab:
 This is an example:
 
