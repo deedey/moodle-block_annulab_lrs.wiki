@@ -1,7 +1,13 @@
 Welcome to the moodle_annulabLRS wiki!
 
-Annulab LRS is currently adopts a dedicated LRS previously to the LMS Formagri.
-You can create you account on http://lrs.annulab.com and configure your Moodle plugins like Tincanlaunch ana logstore_xapi with the parametrers delivered to you by annulab:
+This Block is really dedicated to the LRS of Annulab.
+
+Annulab LRS has just adopted the LRS previously, specially and exclusively used by the LMS Formagri.
+
+It is now available to Moodle. 
+
+You can create your account on http://lrs.annulab.com and configure your Moodle plugins like [Tincanlaunch](https://moodle.org/plugins/mod_tincanlaunch) and [logstore_xapi](https://moodle.org/plugins/logstore_xapi) with the parameters delivered to you by Annulab:
+
 This is an example:
 
 ![LrsParams](http://lrs.annulab.com/images/LrsParams.jpg)
