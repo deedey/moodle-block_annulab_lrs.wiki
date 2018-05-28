@@ -1,4 +1,4 @@
-Welcome to the moodle_annulabLRS wiki!
+Welcome to the moodle-block_annulab_lrs wiki!
 
 This Block is really dedicated to the LRS of Annulab.
 
